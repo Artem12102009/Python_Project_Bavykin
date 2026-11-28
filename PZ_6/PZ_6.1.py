@@ -4,11 +4,9 @@
 def stepeney():
     spisok = []
 
-    for a in range(1, 11):
-        b = 2 ** a
-        spisok.append(b)
+    for i in range(1, 11):
+        spisok.append(2 ** i)
 
     return spisok
 
-c = stepeney()
-print("Список степеней двойки: ", c)
+print(stepeney())
