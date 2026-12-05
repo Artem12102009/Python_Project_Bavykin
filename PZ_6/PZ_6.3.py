@@ -2,20 +2,25 @@
 минимальным и максимальным элементами (не включая минимальный и
 максимальный элементы).'''
 
+import random
+
 def obnulit(d):
-    c = d.copy()
-    i_min = c.index(min(c))
-    i_max = c.index(max(c))
+    i_min = d.index(min(d))
+    i_max = d.index(max(d))
 
     a = min(i_min, i_max) + 1
     b = max(i_min, i_max)
 
     for i in range(a, b):
-        c[i] = 0
-    return c
+        d[i] = 0
+    return d
 
-
-d = [4, 1, 3, 7, 9, 2]
-print(obnulit(d))
+n = int(input("Введите кол-во элементов в списке: "))
+d = []
+for i in range(n):
+    x = random.randint(1, 20)
+    d.append(x)
+print("Исходный список:", d)
+print("Результат:", obnulit(d))
 
 

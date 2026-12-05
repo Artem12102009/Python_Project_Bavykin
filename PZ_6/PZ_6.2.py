@@ -2,6 +2,8 @@
 левого соседа, и количество таких элементов. Найденные номера выводить в
 порядке их убывания.'''
 
+import random
+
 def left_sosed(a):
     nomera = []
 
@@ -12,7 +14,13 @@ def left_sosed(a):
     return nomera, len(nomera)
 
 
-a = [5, 2, 8, 10, 3, 7]
+n = int(input("Введите кол-во элементов в списке: "))
+a = []
+for i in range(n):
+    x = random.randint(1, 20)
+    a.append(x)
+
 nomera, skolko = left_sosed(a)
-print("Номера по убыванию: ", nomera)
-print("Количество: ", skolko)
+print("Исходный список:", a)
+print("Номера по убыванию:", nomera)
+print("Кол-во:", skolko)
